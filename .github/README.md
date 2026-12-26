@@ -6,7 +6,7 @@
 
 ---
 
-> **Archived.** I'm not working on this fork anymore.
+> **Archived.** My fix is in the original now, so I don't need this copy.
 
 This is my fork of [RemCTL](https://github.com/viticci/remctl) by Federico Viticci, which controls Apple Reminders from the command line and from AI apps.
 
